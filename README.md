@@ -107,6 +107,14 @@ The documented ESOL split command requires separate real-data execution approval
 
 Chathuranga Sudusinghe started the project in the
 [original research repository](https://github.com/chathuranga-sudusinghe/molecular-property-gnn).
+
+For the Vora migration, Codex exported the selected source, tests, and
+documentation and updated `README.md`, `AGENTS.md`, and `.gitignore`. Claude
+provided AI feedback on the planned study and reviewed the agent instructions
+and ignore rules. Chathuranga Sudusinghe checked the local Git setup and, as
+Owner, reviewed and accepted the public-facing wording for this snapshot.
+Scientific conclusions require qualified independent human review.
+
 A software license has yet to be selected for this snapshot. See the
 [dataset documentation](docs/dataset.md#provenance) for dataset provenance and
 redistribution limitations.

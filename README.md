@@ -115,6 +115,9 @@ and ignore rules. Chathuranga Sudusinghe checked the local Git setup and, as
 Owner, reviewed and accepted the public-facing wording for this snapshot.
 Scientific conclusions require qualified independent human review.
 
-A software license has yet to be selected for this snapshot. See the
-[dataset documentation](docs/dataset.md#provenance) for dataset provenance and
-redistribution limitations.
+Copyright © 2026 Chathuranga Sudusinghe. The [Apache License 2.0](LICENSE)
+applies to the project's original source code, synthetic tests, and original
+documentation that Chathuranga Sudusinghe has the rights to license. The grant
+excludes the ESOL dataset, record-level audit content, and third-party materials.
+See the [dataset documentation](docs/dataset.md#provenance) for dataset provenance
+and redistribution limitations.

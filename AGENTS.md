@@ -66,9 +66,15 @@ remain outside agent access.
 - Identify the workspace and inspect the current branch and status before edits.
   Preserve unrelated changes. Work on the approved branch and files for an issue
   in `vora-open-research/molecular-property-gnn`. Ask the Owner for the bootstrap
-  procedure when the repository or issue tracker is unavailable. Use the
-  Owner-approved branch strategy and verified PR base. Hosted branch roles and
-  controls are pending verification.
+  procedure when the repository or issue tracker is unavailable.
+- Use `dev` as the integration branch. Start each temporary
+  `<type>/issue-<number>-<topic>` branch from `dev`, open its PR against `dev`,
+  and squash merge it after review and Owner acceptance. This applies to
+  features, fixes, documentation, and release preparation.
+- Use `main` as the stable release branch. Only approved release PRs from `dev`
+  may enter `main`. Merge release PRs with a merge commit to preserve ancestry.
+  Require reviewed PRs for both permanent branches after bootstrap. Verify the
+  actual hosted default branch and protections before relying on them.
 - Git state changes and GitHub writes are Owner-operated for this project.
   Propose exact commands when relevant. Suggest explicit staging paths and
   review the staged diff before recommending a commit. Use reviewed PRs for
